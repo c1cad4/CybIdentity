@@ -1,21 +1,13 @@
+[**◈ C1CAD4**](https://github.com/c1cad4)　/　`IDENTITY`　/　`DESIGN`
+
 # CybIdentity
 
-Криптографическая идентичность участников
+**Prove control of a key without sharing its secret.**
 
-## Статус
+**Proposal** · Bind a one-time challenge to a public key, audience and expiry. Treat key rotation as a separate event.
 
-Архитектурный проект: реализация этого компонента ещё не создана.
-Название и описание определяют направление, но не подтверждают готовую возможность.
+**First test** · Verify the same signed challenge twice. Only the first attempt should succeed.
 
-## Место в системе
+---
 
-[Границы подсистем](https://github.com/c1cad4/cybOS/blob/main/docs/NEW_COMPONENTS.md)
-поясняют связь с существующими модулями. Рабочая вертикаль агентов и памяти
-находится в [CybCore](https://github.com/c1cad4/CybCore).
-
-## Критерии следующей реализации
-
-- Явный контракт входных данных, результатов и ошибок.
-- Сквозной сценарий с существующим интегратором вместо отдельного несвязанного demo.
-- Тесты отказов, соответствующие назначению компонента.
-- Реальные измерения или отчётливо обозначенная симуляция.
+Design only · [Component map](https://github.com/c1cad4/cybOS/blob/main/docs/NEW_COMPONENTS.md) · [License](LICENSE)
